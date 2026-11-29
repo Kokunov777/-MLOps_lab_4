@@ -1,0 +1,26 @@
+﻿PS> curl.exe -i -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" --data-binary "@logs\invalid_missing.json"
+HTTP/1.1 422 Unprocessable Entity
+date: Sun, 29 Nov 2026 08:40:00 GMT
+server: uvicorn
+content-length: 465
+content-type: application/json
+
+{"detail":{"message":"row 0: each instance must contain exactly these features","features":["age","workclass","fnlwgt","education","education-num","marital-status","occupation","relationship","race","sex","capital-gain","capital-loss","hours-per-week","native-country"],"missing":["capital-gain","capital-loss","education","education-num","fnlwgt","hours-per-week","marital-status","native-country","occupation","race","relationship","sex","workclass"],"extra":[]}}
+
+PS> curl.exe -i -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" --data-binary "@logs\invalid_empty.json"
+HTTP/1.1 422 Unprocessable Entity
+date: Sun, 29 Nov 2026 08:40:00 GMT
+server: uvicorn
+content-length: 197
+content-type: application/json
+
+{"detail":[{"type":"too_short","loc":["body","instances"],"msg":"List should have at least 1 item after validation, not 0","input":[],"ctx":{"field_type":"List","min_length":1,"actual_length":0}}]}
+
+PS> curl.exe -i -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" --data-binary "@sample_request.json"
+HTTP/1.1 200 OK
+date: Sun, 29 Nov 2026 08:40:00 GMT
+server: uvicorn
+content-length: 119
+content-type: application/json
+
+{"predictions":[0,0,0],"class_names":["<=50K","<=50K","<=50K"],"model_version":"1","n_instances":3,"latency_ms":14.642}

@@ -1,0 +1,94 @@
+﻿PS> python src\promote.py --version 1
+{
+  "model": "adult-income-classifier",
+  "alias": "champion",
+  "version": "1",
+  "run_id": "eb9332d91af64e3f8477052d8f0a668c",
+  "model_uri": "models:/adult-income-classifier@champion"
+}
+
+PS> python src\export_model.py
+{
+  "name": "adult-income-classifier",
+  "version": "1",
+  "run_id": "eb9332d91af64e3f8477052d8f0a668c",
+  "source": "https://archive.ics.uci.edu/dataset/2/adult",
+  "dataset_sha256": "4b73a16de3b96fc1f83196b80c0bdd55bb5d6c3d00ed06e21b326477c84f73a9",
+  "features": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "education-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country"
+  ],
+  "numeric_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "categorical_features": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+  ],
+  "classes": [
+    "<=50K",
+    ">50K"
+  ],
+  "missing_marker": "?",
+  "n_test": 16281
+}
+expected_predictions = [0, 0, 0]
+
+PS> python src\evaluate.py
+{
+  "test_accuracy": 0.8510533750998096,
+  "test_f1_macro": 0.7821137423777951,
+  "test_f1_positive": 0.6595535588937246,
+  "n_test": 16281,
+  "classification_report": {
+    "<=50K": {
+      "precision": 0.8848815749000307,
+      "recall": 0.925371934057097,
+      "f1-score": 0.9046739258618657,
+      "support": 12435.0
+    },
+    ">50K": {
+      "precision": 0.7168141592920354,
+      "recall": 0.6107644305772231,
+      "f1-score": 0.6595535588937246,
+      "support": 3846.0
+    },
+    "accuracy": 0.8510533750998096,
+    "macro avg": {
+      "precision": 0.8008478670960331,
+      "recall": 0.76806818231716,
+      "f1-score": 0.7821137423777951,
+      "support": 16281.0
+    },
+    "weighted avg": {
+      "precision": 0.8451796351894263,
+      "recall": 0.8510533750998096,
+      "f1-score": 0.8467700543945437,
+      "support": 16281.0
+    }
+  },
+  "model_version": "1"
+}

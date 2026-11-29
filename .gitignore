@@ -1,0 +1,17 @@
+@'
+.venv/
+__pycache__/
+*.pyc
+
+mlruns/
+mlartifacts/
+mlflow-data/
+
+exported_model/model.pkl
+exported_model/MLmodel
+exported_model/conda.yaml
+exported_model/python_env.yaml
+exported_model/requirements.txt
+
+test_confusion_matrix.png
+'@ | Set-Content -Encoding UTF8 .gitignore

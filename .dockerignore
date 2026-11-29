@@ -1,0 +1,12 @@
+.venv
+.git
+__pycache__
+*.pyc
+mlflow-data
+screenshots
+logs
+report
+scripts
+data
+*.zip
+*.pdf

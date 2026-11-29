@@ -1,0 +1,9 @@
+PASS GET /health -> 200
+PASS GET /metadata -> 200
+PASS POST /predict:(batch of 3) -> 200
+PASS POST /predict: missing features -> 422
+PASS POST /predict: empty batch -> 422
+PASS POST /predict: extra field -> 422
+PASS POST /predict: wrong numeric type -> 422
+PASS POST /predict: single valid row -> 200
+PASS: все проверки API пройдены; ответы совпадают с экспортированной моделью

@@ -1,0 +1,7 @@
+PS> docker image inspect adult-income-api:v1 --format "{{.Id}}"
+sha256:63586fe7b96a60537903749a5561c80adb60fdefdf80a5f9060099309841cbeb
+PS> docker run -d --name adult-income-api -p 127.0.0.1:8000:8000 adult-income-api:v1
+29d782a6897448346d0b1b9bb7ed0726b8aaff3d7bdfed7865559948f25c859a
+PS> docker ps
+NAMES              IMAGE                 STATUS                                     PORTS
+adult-income-api   adult-income-api:v1   Up Less than a second (health: starting)   127.0.0.1:8000->8000/tcp

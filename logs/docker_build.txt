@@ -1,0 +1,583 @@
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 645B 0.0s done
+#1 DONE 0.1s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 ...
+System.Management.Automation.RemoteException
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 2.6s
+System.Management.Automation.RemoteException
+#4 [internal] load .dockerignore
+#4 transferring context: 130B 0.0s done
+#4 DONE 0.1s
+System.Management.Automation.RemoteException
+#5 [internal] load build context
+#5 DONE 0.0s
+System.Management.Automation.RemoteException
+#6 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#6 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0B / 248B 0.2s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.2s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#6 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.3s done
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 1.05MB / 12.12MB 0.9s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 3.15MB / 12.12MB 1.1s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 4.19MB / 12.12MB 1.2s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 5.24MB / 12.12MB 1.7s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 6.29MB / 12.12MB 1.8s
+#6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.05MB / 1.29MB 2.0s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 7.34MB / 12.12MB 2.1s
+#6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 2.1s done
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 9.44MB / 12.12MB 2.4s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 11.53MB / 12.12MB 2.6s
+#6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 2.6s done
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 2.9s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 4.19MB / 29.84MB 4.2s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 6.29MB / 29.84MB 5.4s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 8.39MB / 29.84MB 6.9s
+#6 ...
+System.Management.Automation.RemoteException
+#5 [internal] load build context
+#5 transferring context: 146.83MB 8.4s done
+#5 DONE 8.5s
+System.Management.Automation.RemoteException
+#6 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 10.49MB / 29.84MB 8.6s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 12.58MB / 29.84MB 10.5s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 14.68MB / 29.84MB 12.2s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 16.78MB / 29.84MB 13.5s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 18.87MB / 29.84MB 14.9s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 20.97MB / 29.84MB 15.9s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 23.07MB / 29.84MB 17.1s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 25.17MB / 29.84MB 18.3s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 27.26MB / 29.84MB 19.8s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.36MB / 29.84MB 21.5s
+#6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 21.7s done
+#6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.9s done
+#6 DONE 23.1s
+System.Management.Automation.RemoteException
+#6 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#6 DONE 23.2s
+System.Management.Automation.RemoteException
+#6 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.5s done
+#6 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233
+#6 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#6 DONE 23.8s
+System.Management.Automation.RemoteException
+#7 [2/7] WORKDIR /app
+#7 DONE 0.3s
+System.Management.Automation.RemoteException
+#8 [3/7] COPY requirements.txt .
+#8 DONE 0.1s
+System.Management.Automation.RemoteException
+#9 [4/7] RUN pip install --no-cache-dir -r requirements.txt
+#9 1.783 Collecting mlflow==3.5.0 (from -r requirements.txt (line 1))
+#9 32.06   Downloading mlflow-3.5.0-py3-none-any.whl.metadata (30 kB)
+#9 32.36 Collecting scikit-learn==1.7.2 (from -r requirements.txt (line 2))
+#9 32.43   Downloading scikit_learn-1.7.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+#9 32.79 Collecting pandas==2.3.3 (from -r requirements.txt (line 3))
+#9 32.86   Downloading pandas-2.3.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+#9 33.39 Collecting numpy==2.2.6 (from -r requirements.txt (line 4))
+#9 33.46   Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+#9 33.75 Collecting matplotlib==3.10.7 (from -r requirements.txt (line 5))
+#9 33.83   Downloading matplotlib-3.10.7-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+#9 33.98 Collecting fastapi==0.119.0 (from -r requirements.txt (line 6))
+#9 34.06   Downloading fastapi-0.119.0-py3-none-any.whl.metadata (28 kB)
+#9 34.17 Collecting uvicorn==0.37.0 (from -r requirements.txt (line 7))
+#9 34.25   Downloading uvicorn-0.37.0-py3-none-any.whl.metadata (6.6 kB)
+#9 34.83 Collecting sqlalchemy==2.0.44 (from -r requirements.txt (line 8))
+#9 34.91   Downloading sqlalchemy-2.0.44-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.5 kB)
+#9 35.16 Collecting pydantic>=2.0 (from -r requirements.txt (line 9))
+#9 35.23   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#9 35.63 Collecting pillow==13.0.0 (from -r requirements.txt (line 10))
+#9 35.70   Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#9 35.79 Collecting python-docx==1.2.0 (from -r requirements.txt (line 11))
+#9 35.86   Downloading python_docx-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+#9 35.97 Collecting mlflow-skinny==3.5.0 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 36.05   Downloading mlflow_skinny-3.5.0-py3-none-any.whl.metadata (31 kB)
+#9 36.15 Collecting mlflow-tracing==3.5.0 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 36.22   Downloading mlflow_tracing-3.5.0-py3-none-any.whl.metadata (19 kB)
+#9 36.32 Collecting Flask-CORS<7 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 36.39   Downloading flask_cors-6.0.5-py3-none-any.whl.metadata (5.4 kB)
+#9 36.48 Collecting Flask<4 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 36.56   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+#9 36.68 Collecting alembic!=1.10.0,<2 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 36.78   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+#9 37.15 Collecting cryptography<47,>=43.0.0 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 37.22   Downloading cryptography-46.0.7-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (5.7 kB)
+#9 37.32 Collecting docker<8,>=4.0.0 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 37.39   Downloading docker-7.2.0-py3-none-any.whl.metadata (3.8 kB)
+#9 37.51 Collecting fastmcp<3,>=2.0.0 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 37.58   Downloading fastmcp-2.14.7-py3-none-any.whl.metadata (20 kB)
+#9 37.68 Collecting graphene<4 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 37.75   Downloading graphene-3.4.3-py2.py3-none-any.whl.metadata (6.9 kB)
+#9 37.85 Collecting gunicorn<24 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 37.92   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+#9 38.12 Collecting pyarrow<22,>=4.0.0 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 38.19   Downloading pyarrow-21.0.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+#9 38.43 Collecting scipy<2 (from mlflow==3.5.0->-r requirements.txt (line 1))
+#9 38.51   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+#9 38.65 Collecting joblib>=1.2.0 (from scikit-learn==1.7.2->-r requirements.txt (line 2))
+#9 38.72   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+#9 38.80 Collecting threadpoolctl>=3.1.0 (from scikit-learn==1.7.2->-r requirements.txt (line 2))
+#9 38.88   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+#9 38.97 Collecting python-dateutil>=2.8.2 (from pandas==2.3.3->-r requirements.txt (line 3))
+#9 39.04   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#9 39.17 Collecting pytz>=2020.1 (from pandas==2.3.3->-r requirements.txt (line 3))
+#9 39.24   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+#9 39.33 Collecting tzdata>=2022.7 (from pandas==2.3.3->-r requirements.txt (line 3))
+#9 39.40   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#9 39.55 Collecting contourpy>=1.0.1 (from matplotlib==3.10.7->-r requirements.txt (line 5))
+#9 39.63   Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#9 39.71 Collecting cycler>=0.10 (from matplotlib==3.10.7->-r requirements.txt (line 5))
+#9 39.78   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+#9 40.07 Collecting fonttools>=4.22.0 (from matplotlib==3.10.7->-r requirements.txt (line 5))
+#9 40.14   Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+#9 40.35 Collecting kiwisolver>=1.3.1 (from matplotlib==3.10.7->-r requirements.txt (line 5))
+#9 40.42   Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+#9 40.52 Collecting packaging>=20.0 (from matplotlib==3.10.7->-r requirements.txt (line 5))
+#9 40.59   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#9 40.70 Collecting pyparsing>=3 (from matplotlib==3.10.7->-r requirements.txt (line 5))
+#9 40.77   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+#9 40.91 Collecting starlette<0.49.0,>=0.40.0 (from fastapi==0.119.0->-r requirements.txt (line 6))
+#9 40.99   Downloading starlette-0.48.0-py3-none-any.whl.metadata (6.3 kB)
+#9 41.11 Collecting typing-extensions>=4.8.0 (from fastapi==0.119.0->-r requirements.txt (line 6))
+#9 41.19   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 41.28 Collecting click>=7.0 (from uvicorn==0.37.0->-r requirements.txt (line 7))
+#9 41.36   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 41.44 Collecting h11>=0.8 (from uvicorn==0.37.0->-r requirements.txt (line 7))
+#9 41.52   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 41.79 Collecting greenlet>=1 (from sqlalchemy==2.0.44->-r requirements.txt (line 8))
+#9 41.87   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#9 42.30 Collecting lxml>=3.1.0 (from python-docx==1.2.0->-r requirements.txt (line 11))
+#9 42.38   Downloading lxml-6.2.0-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (5.6 kB)
+#9 42.48 Collecting cachetools<7,>=5.0.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 42.55   Downloading cachetools-6.2.6-py3-none-any.whl.metadata (5.6 kB)
+#9 42.64 Collecting cloudpickle<4 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 42.72   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+#9 42.84 Collecting databricks-sdk<1,>=0.20.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 42.92   Downloading databricks_sdk-0.171.0-py3-none-any.whl.metadata (44 kB)
+#9 43.06 Collecting gitpython<4,>=3.1.9 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 43.14   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+#9 43.26 Collecting importlib_metadata!=4.7.0,<9,>=3.7.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 43.33   Downloading importlib_metadata-8.9.0-py3-none-any.whl.metadata (4.5 kB)
+#9 43.46 Collecting opentelemetry-api<3,>=1.9.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 43.54   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#9 43.64 Collecting opentelemetry-proto<3,>=1.9.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 43.71   Downloading opentelemetry_proto-1.45.2-py3-none-any.whl.metadata (2.3 kB)
+#9 43.81 Collecting opentelemetry-sdk<3,>=1.9.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 43.88   Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl.metadata (1.6 kB)
+#9 43.89 Collecting packaging>=20.0 (from matplotlib==3.10.7->-r requirements.txt (line 5))
+#9 43.96   Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+#9 44.29 Collecting protobuf<7,>=3.12.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 44.37   Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+#9 44.50 Collecting python-dotenv<2,>=0.19.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 44.58   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#9 44.70 Collecting pyyaml<7,>=5.1 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 44.78   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#9 44.88 Collecting requests<3,>=2.17.3 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 44.96   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#9 45.04 Collecting sqlparse<1,>=0.4.0 (from mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 45.11   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+#9 45.21 Collecting annotated-types>=0.6.0 (from pydantic>=2.0->-r requirements.txt (line 9))
+#9 45.28   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 46.43 Collecting pydantic-core==2.50.5 (from pydantic>=2.0->-r requirements.txt (line 9))
+#9 46.50   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#9 46.59 Collecting typing-inspection>=0.4.4 (from pydantic>=2.0->-r requirements.txt (line 9))
+#9 46.66   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 46.77 Collecting Mako (from alembic!=1.10.0,<2->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 46.84   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+#9 47.06 Collecting cffi>=2.0.0 (from cryptography<47,>=43.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 47.14   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#9 47.25 Collecting urllib3>=1.26.0 (from docker<8,>=4.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 47.32   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#9 47.42 Collecting authlib>=1.6.5 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 47.49   Downloading authlib-1.9.10-py2.py3-none-any.whl.metadata (10 kB)
+#9 47.61 Collecting cyclopts>=4.0.0 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 47.68   Downloading cyclopts-5.5.3-py3-none-any.whl.metadata (12 kB)
+#9 47.77 Collecting exceptiongroup>=1.2.2 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 47.85   Downloading exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+#9 47.96 Collecting fakeredis<2.35.0 (from fakeredis[lua]<2.35.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 48.03   Downloading fakeredis-2.34.1-py3-none-any.whl.metadata (4.4 kB)
+#9 48.12 Collecting httpx>=0.28.1 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 48.20   Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+#9 48.28 Collecting jsonref>=1.1.0 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 48.35   Downloading jsonref-1.1.0-py3-none-any.whl.metadata (2.7 kB)
+#9 48.43 Collecting jsonschema-path>=0.3.4 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 48.51   Downloading jsonschema_path-0.5.0-py3-none-any.whl.metadata (8.1 kB)
+#9 48.61 Collecting mcp<2.0,>=1.24.0 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 48.69   Downloading mcp-1.30.0-py3-none-any.whl.metadata (9.3 kB)
+#9 48.77 Collecting openapi-pydantic>=0.5.1 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 48.84   Downloading openapi_pydantic-0.6.0-py3-none-any.whl.metadata (12 kB)
+#9 48.94 Collecting platformdirs>=4.0.0 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 49.02   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+#9 49.10 Collecting py-key-value-aio<0.4.0,>=0.3.0 (from py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 49.18   Downloading py_key_value_aio-0.3.0-py3-none-any.whl.metadata (2.5 kB)
+#9 49.31 Collecting pydocket>=0.17.2 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 49.39   Downloading pydocket-0.33.0-py3-none-any.whl.metadata (5.5 kB)
+#9 49.47 Collecting pyperclip>=1.9.0 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 49.55   Downloading pyperclip-1.11.0-py3-none-any.whl.metadata (2.4 kB)
+#9 49.67 Collecting rich>=13.9.4 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 49.74   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+#9 49.99 Collecting websockets>=15.0.1 (from fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 50.07   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#9 50.15 Collecting blinker>=1.9.0 (from Flask<4->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 50.39   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#9 50.47 Collecting itsdangerous>=2.2.0 (from Flask<4->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 50.55   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#9 50.63 Collecting jinja2>=3.1.2 (from Flask<4->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 50.71   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#9 50.90 Collecting markupsafe>=2.1.1 (from Flask<4->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 50.97   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#9 51.07 Collecting werkzeug>=3.1.0 (from Flask<4->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 51.14   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#9 51.26 Collecting graphql-core<3.3,>=3.1 (from graphene<4->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 51.34   Downloading graphql_core-3.2.14-py3-none-any.whl.metadata (11 kB)
+#9 51.43 Collecting graphql-relay<3.3,>=3.1 (from graphene<4->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 51.50   Downloading graphql_relay-3.2.0-py3-none-any.whl.metadata (12 kB)
+#9 51.51 Collecting python-dateutil>=2.8.2 (from pandas==2.3.3->-r requirements.txt (line 3))
+#9 51.58   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#9 51.69 Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas==2.3.3->-r requirements.txt (line 3))
+#9 51.76   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#9 51.87 Collecting anyio<5,>=3.6.2 (from starlette<0.49.0,>=0.40.0->fastapi==0.119.0->-r requirements.txt (line 6))
+#9 51.95   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 52.06 Collecting idna>=2.8 (from anyio<5,>=3.6.2->starlette<0.49.0,>=0.40.0->fastapi==0.119.0->-r requirements.txt (line 6))
+#9 52.13   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 52.25 Collecting joserfc>=1.6.8 (from authlib>=1.6.5->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 52.33   Downloading joserfc-1.8.0-py3-none-any.whl.metadata (3.1 kB)
+#9 52.41 Collecting pycparser (from cffi>=2.0.0->cryptography<47,>=43.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 52.49   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#9 52.57 Collecting attrs>=23.1.0 (from cyclopts>=4.0.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 52.65   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#9 52.73 Collecting docstring-parser<4.0,>=0.15 (from cyclopts>=4.0.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 52.80   Downloading docstring_parser-0.18.0-py3-none-any.whl.metadata (3.5 kB)
+#9 52.89 Collecting rich-rst<3,>=2.0.1 (from cyclopts>=4.0.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 52.96   Downloading rich_rst-2.2.0-py3-none-any.whl.metadata (5.0 kB)
+#9 53.07 Collecting certifi>=2026.10.19 (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 53.15   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#9 53.29 Collecting google-auth~=2.0 (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 53.37   Downloading google_auth-2.63.1-py3-none-any.whl.metadata (6.0 kB)
+#9 53.55 Collecting redis>=4.3 (from fakeredis<2.35.0->fakeredis[lua]<2.35.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 53.63   Downloading redis-8.2.0-py3-none-any.whl.metadata (18 kB)
+#9 53.72 Collecting sortedcontainers>=2 (from fakeredis<2.35.0->fakeredis[lua]<2.35.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 53.79   Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+#9 53.95 Collecting lupa>=2.1 (from fakeredis[lua]<2.35.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 54.02   Downloading lupa-2.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (60 kB)
+#9 54.13 Collecting gitdb<5,>=4.0.1 (from gitpython<4,>=3.1.9->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 54.20   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+#9 54.30 Collecting httpcore==1.* (from httpx>=0.28.1->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 54.38   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#9 54.48 Collecting zipp>=3.20 (from importlib_metadata!=4.7.0,<9,>=3.7.0->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 54.56   Downloading zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+#9 54.66 Collecting pathable<0.7.0,>=0.6.0 (from jsonschema-path>=0.3.4->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 54.73   Downloading pathable-0.6.0-py3-none-any.whl.metadata (7.2 kB)
+#9 54.84 Collecting referencing<0.38.0 (from jsonschema-path>=0.3.4->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 54.91   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#9 55.01 Collecting httpx-sse>=0.4 (from mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 55.08   Downloading httpx_sse-0.4.3-py3-none-any.whl.metadata (9.7 kB)
+#9 55.19 Collecting jsonschema>=4.20.0 (from mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 55.26   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+#9 55.35 Collecting pydantic-settings>=2.5.2 (from mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 55.43   Downloading pydantic_settings-2.16.3-py3-none-any.whl.metadata (4.0 kB)
+#9 55.55 Collecting pyjwt>=2.10.1 (from pyjwt[crypto]>=2.10.1->mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 55.62   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#9 55.71 Collecting python-multipart>=0.0.9 (from mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 55.78   Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+#9 55.87 Collecting sse-starlette>=1.6.1 (from mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 55.95   Downloading sse_starlette-3.7.1-py3-none-any.whl.metadata (15 kB)
+#9 56.18 Collecting opentelemetry-semantic-conventions==0.66b2 (from opentelemetry-sdk<3,>=1.9.0->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 56.26   Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl.metadata (2.4 kB)
+#9 56.35 Collecting py-key-value-shared==0.3.0 (from py-key-value-aio<0.4.0,>=0.3.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 56.42   Downloading py_key_value_shared-0.3.0-py3-none-any.whl.metadata (706 bytes)
+#9 56.51 Collecting beartype>=0.20.0 (from py-key-value-aio<0.4.0,>=0.3.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 56.59   Downloading beartype-0.23.1-py3-none-any.whl.metadata (35 kB)
+#9 56.72 Collecting diskcache>=5.0.0 (from py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 56.79   Downloading diskcache-5.6.3-py3-none-any.whl.metadata (20 kB)
+#9 56.89 Collecting pathvalidate>=3.3.1 (from py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 56.97   Downloading pathvalidate-3.3.1-py3-none-any.whl.metadata (12 kB)
+#9 57.09 Collecting keyring>=25.6.0 (from py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 57.16   Downloading keyring-25.7.0-py3-none-any.whl.metadata (21 kB)
+#9 57.25 Collecting email-validator>=2.0.0 (from pydantic[email]>=2.11.7->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 57.33   Downloading email_validator-2.4.0-py3-none-any.whl.metadata (26 kB)
+#9 57.42 Collecting burner-redis>=0.1.7 (from pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 57.49   Downloading burner_redis-0.1.7-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.8 kB)
+#9 57.57 Collecting cronsim>=2.6 (from pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 57.65   Downloading cronsim-2.9-py3-none-any.whl.metadata (6.9 kB)
+#9 57.74 Collecting prometheus-client>=0.21.1 (from pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 57.81   Downloading prometheus_client-0.26.0-py3-none-any.whl.metadata (2.1 kB)
+#9 57.90 Collecting python-json-logger>=2.0.7 (from pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 57.97   Downloading python_json_logger-4.2.0-py3-none-any.whl.metadata (2.9 kB)
+#9 58.08 Collecting typer>=0.15.1 (from pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 58.15   Downloading typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+#9 58.23 Collecting uncalled-for>=0.6.0 (from pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 58.31   Downloading uncalled_for-0.6.2-py3-none-any.whl.metadata (4.3 kB)
+#9 58.48 Collecting watchfiles>=1.1.1 (from pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 58.55   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#9 58.88 Collecting charset_normalizer<4,>=2 (from requests<3,>=2.17.3->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 58.96   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#9 59.08 Collecting markdown-it-py>=2.2.0 (from rich>=13.9.4->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 59.15   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+#9 59.25 Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.9.4->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 59.33   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#9 59.46 Collecting dnspython>=2.0.0 (from email-validator>=2.0.0->pydantic[email]>=2.11.7->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 59.53   Downloading dnspython-2.9.2-py3-none-any.whl.metadata (5.8 kB)
+#9 59.63 Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython<4,>=3.1.9->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 59.70   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+#9 59.80 Collecting pyasn1-modules>=0.2.1 (from google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 59.87   Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+#9 60.00 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4.20.0->mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 60.07   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#9 60.52 Collecting rpds-py>=0.25.0 (from jsonschema>=4.20.0->mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 60.60   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#9 60.69 Collecting SecretStorage>=3.2 (from keyring>=25.6.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 60.76   Downloading secretstorage-3.5.0-py3-none-any.whl.metadata (4.0 kB)
+#9 60.84 Collecting jeepney>=0.4.2 (from keyring>=25.6.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 60.92   Downloading jeepney-0.9.0-py3-none-any.whl.metadata (1.2 kB)
+#9 61.00 Collecting jaraco.classes (from keyring>=25.6.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 61.07   Downloading jaraco.classes-3.4.0-py3-none-any.whl.metadata (2.6 kB)
+#9 61.16 Collecting jaraco.functools (from keyring>=25.6.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 61.23   Downloading jaraco_functools-4.6.0-py3-none-any.whl.metadata (2.9 kB)
+#9 61.32 Collecting jaraco.context (from keyring>=25.6.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 61.39   Downloading jaraco_context-6.1.2-py3-none-any.whl.metadata (4.2 kB)
+#9 61.48 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.9.4->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 61.56   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#9 61.69 INFO: pip is looking at multiple versions of sse-starlette to determine which version is compatible with other requirements. This could take a while.
+#9 61.69 Collecting sse-starlette>=1.6.1 (from mcp<2.0,>=1.24.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 61.76   Downloading sse_starlette-3.7.0-py3-none-any.whl.metadata (15 kB)
+#9 61.84   Downloading sse_starlette-3.6.0-py3-none-any.whl.metadata (15 kB)
+#9 61.92   Downloading sse_starlette-3.5.1-py3-none-any.whl.metadata (15 kB)
+#9 62.00   Downloading sse_starlette-3.5.0-py3-none-any.whl.metadata (15 kB)
+#9 62.08   Downloading sse_starlette-3.4.11-py3-none-any.whl.metadata (15 kB)
+#9 62.16   Downloading sse_starlette-3.4.10-py3-none-any.whl.metadata (15 kB)
+#9 62.25   Downloading sse_starlette-3.4.9-py3-none-any.whl.metadata (15 kB)
+#9 62.25 INFO: pip is still looking at multiple versions of sse-starlette to determine which version is compatible with other requirements. This could take a while.
+#9 62.33   Downloading sse_starlette-3.4.8-py3-none-any.whl.metadata (15 kB)
+#9 62.41   Downloading sse_starlette-3.4.7-py3-none-any.whl.metadata (15 kB)
+#9 62.49   Downloading sse_starlette-3.4.6-py3-none-any.whl.metadata (15 kB)
+#9 62.57   Downloading sse_starlette-3.4.5-py3-none-any.whl.metadata (15 kB)
+#9 62.65   Downloading sse_starlette-3.4.4-py3-none-any.whl.metadata (15 kB)
+#9 62.66 INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+#9 62.73   Downloading sse_starlette-3.4.3-py3-none-any.whl.metadata (15 kB)
+#9 62.81   Downloading sse_starlette-3.4.2-py3-none-any.whl.metadata (15 kB)
+#9 62.89   Downloading sse_starlette-3.4.1-py3-none-any.whl.metadata (15 kB)
+#9 62.97   Downloading sse_starlette-3.3.4-py3-none-any.whl.metadata (14 kB)
+#9 63.07   Downloading sse_starlette-3.3.3-py3-none-any.whl.metadata (14 kB)
+#9 63.15   Downloading sse_starlette-3.3.2-py3-none-any.whl.metadata (14 kB)
+#9 63.24   Downloading sse_starlette-3.3.1-py3-none-any.whl.metadata (14 kB)
+#9 63.32   Downloading sse_starlette-3.3.0-py3-none-any.whl.metadata (14 kB)
+#9 63.40   Downloading sse_starlette-3.2.1-py3-none-any.whl.metadata (14 kB)
+#9 63.48   Downloading sse_starlette-3.2.0-py3-none-any.whl.metadata (12 kB)
+#9 63.56   Downloading sse_starlette-3.1.2-py3-none-any.whl.metadata (12 kB)
+#9 63.64   Downloading sse_starlette-3.1.1-py3-none-any.whl.metadata (12 kB)
+#9 63.72   Downloading sse_starlette-3.1.0-py3-none-any.whl.metadata (12 kB)
+#9 63.80   Downloading sse_starlette-3.0.4-py3-none-any.whl.metadata (12 kB)
+#9 63.88   Downloading sse_starlette-3.0.3-py3-none-any.whl.metadata (12 kB)
+#9 63.98 Collecting shellingham>=1.3.0 (from typer>=0.15.1->pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 64.05   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+#9 64.15 Collecting annotated-doc>=0.0.2 (from typer>=0.15.1->pydocket>=0.17.2->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 64.22   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#9 64.39 Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 64.46   Downloading pyasn1-0.6.5-py3-none-any.whl.metadata (8.4 kB)
+#9 64.61 Collecting more-itertools (from jaraco.classes->keyring>=25.6.0->py-key-value-aio[disk,keyring,memory]<0.4.0,>=0.3.0->fastmcp<3,>=2.0.0->mlflow==3.5.0->-r requirements.txt (line 1))
+#9 64.69   Downloading more_itertools-11.2.1-py3-none-any.whl.metadata (42 kB)
+#9 64.89 Downloading mlflow-3.5.0-py3-none-any.whl (8.8 MB)
+#9 67.57    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 8.8/8.8 MB 3.3 MB/s eta 0:00:00
+#9 67.65 Downloading scikit_learn-1.7.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.5 MB)
+#9 69.93    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 9.5/9.5 MB 4.1 MB/s eta 0:00:00
+#9 70.00 Downloading pandas-2.3.3-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+#9 73.11    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 12.4/12.4 MB 4.0 MB/s eta 0:00:00
+#9 73.19 Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+#9 77.42    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 16.5/16.5 MB 3.9 MB/s eta 0:00:00
+#9 77.50 Downloading matplotlib-3.10.7-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.7 MB)
+#9 79.94    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 8.7/8.7 MB 3.5 MB/s eta 0:00:00
+#9 80.01 Downloading fastapi-0.119.0-py3-none-any.whl (107 kB)
+#9 80.12 Downloading uvicorn-0.37.0-py3-none-any.whl (67 kB)
+#9 80.21 Downloading sqlalchemy-2.0.44-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+#9 81.38    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 3.3/3.3 MB 2.9 MB/s eta 0:00:00
+#9 81.45 Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#9 84.16    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 7.1/7.1 MB 2.6 MB/s eta 0:00:00
+#9 84.23 Downloading python_docx-1.2.0-py3-none-any.whl (252 kB)
+#9 84.50 Downloading mlflow_skinny-3.5.0-py3-none-any.whl (2.3 MB)
+#9 85.59    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 2.3/2.3 MB 2.1 MB/s eta 0:00:00
+#9 85.67 Downloading mlflow_tracing-3.5.0-py3-none-any.whl (1.3 MB)
+#9 86.19    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 1.3/1.3 MB 2.7 MB/s eta 0:00:00
+#9 86.26 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#9 86.51 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 87.33    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 2.3/2.3 MB 2.8 MB/s eta 0:00:00
+#9 87.40 Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+#9 87.57 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 87.64 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 87.75 Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+#9 87.95 Downloading cryptography-46.0.7-cp311-abi3-manylinux_2_34_x86_64.whl (4.5 MB)
+#9 89.47    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 4.5/4.5 MB 2.9 MB/s eta 0:00:00
+#9 89.55 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+#9 89.62 Downloading docker-7.2.0-py3-none-any.whl (148 kB)
+#9 89.73 Downloading fastmcp-2.14.7-py3-none-any.whl (418 kB)
+#9 89.94 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+#9 90.04 Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+#9 90.12 Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+#9 92.23    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 6.7/6.7 MB 3.2 MB/s eta 0:00:00
+#9 92.30 Downloading graphene-3.4.3-py2.py3-none-any.whl (114 kB)
+#9 92.42 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+#9 92.60    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 621.4/621.4 kB 3.7 MB/s eta 0:00:00
+#9 92.67 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+#9 92.76 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 92.84 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+#9 93.00 Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+#9 93.42    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 1.5/1.5 MB 3.7 MB/s eta 0:00:00
+#9 93.49 Downloading lxml-6.2.0-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+#9 95.23    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 5.3/5.3 MB 3.0 MB/s eta 0:00:00
+#9 95.31 Downloading packaging-25.0-py3-none-any.whl (66 kB)
+#9 95.40 Downloading pyarrow-21.0.0-cp312-cp312-manylinux_2_28_x86_64.whl (42.8 MB)
+#9 118.0    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 42.8/42.8 MB 1.9 MB/s eta 0:00:00
+#9 118.1 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#9 118.2 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#9 118.4 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#9 118.6 Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+#9 127.5    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 35.3/35.3 MB 4.0 MB/s eta 0:00:00
+#9 127.5 Downloading starlette-0.48.0-py3-none-any.whl (73 kB)
+#9 127.6 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+#9 127.7 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 127.8 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 127.9 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#9 128.0 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 128.1 Downloading authlib-1.9.10-py2.py3-none-any.whl (267 kB)
+#9 128.3 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#9 128.4 Downloading cachetools-6.2.6-py3-none-any.whl (11 kB)
+#9 128.4 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+#9 128.6 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+#9 128.7 Downloading cyclopts-5.5.3-py3-none-any.whl (301 kB)
+#9 128.8 Downloading databricks_sdk-0.171.0-py3-none-any.whl (1.3 MB)
+#9 129.2    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 1.3/1.3 MB 3.4 MB/s eta 0:00:00
+#9 129.3 Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+#9 129.4 Downloading fakeredis-2.34.1-py3-none-any.whl (122 kB)
+#9 129.5 Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+#9 129.6 Downloading graphql_core-3.2.14-py3-none-any.whl (279 kB)
+#9 129.8 Downloading graphql_relay-3.2.0-py3-none-any.whl (16 kB)
+#9 129.8 Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+#9 129.9 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#9 130.0 Downloading importlib_metadata-8.9.0-py3-none-any.whl (27 kB)
+#9 130.1 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#9 130.2 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#9 130.3 Downloading jsonref-1.1.0-py3-none-any.whl (9.4 kB)
+#9 130.4 Downloading jsonschema_path-0.5.0-py3-none-any.whl (24 kB)
+#9 130.4 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#9 130.5 Downloading mcp-1.30.0-py3-none-any.whl (234 kB)
+#9 130.7 Downloading openapi_pydantic-0.6.0-py3-none-any.whl (96 kB)
+#9 130.8 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#9 130.8 Downloading opentelemetry_proto-1.45.2-py3-none-any.whl (72 kB)
+#9 130.9 Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl (141 kB)
+#9 131.0 Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl (206 kB)
+#9 131.2 Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+#9 131.3 Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+#9 131.4 Downloading py_key_value_aio-0.3.0-py3-none-any.whl (96 kB)
+#9 131.5 Downloading py_key_value_shared-0.3.0-py3-none-any.whl (19 kB)
+#9 131.6 Downloading pydocket-0.33.0-py3-none-any.whl (167 kB)
+#9 131.7 Downloading pyperclip-1.11.0-py3-none-any.whl (11 kB)
+#9 131.8 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#9 131.9 Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+#9 132.1    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 849.2/849.2 kB 3.6 MB/s eta 0:00:00
+#9 132.2 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#9 132.3 Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+#9 132.4 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#9 132.5 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+#9 132.6 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#9 132.7 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#9 132.9 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#9 133.0 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+#9 133.1 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#9 133.2 Downloading beartype-0.23.1-py3-none-any.whl (1.6 MB)
+#9 133.6    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 1.6/1.6 MB 3.5 MB/s eta 0:00:00
+#9 133.7 Downloading burner_redis-0.1.7-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.4 MB)
+#9 134.1    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 1.4/1.4 MB 3.6 MB/s eta 0:00:00
+#9 134.2 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#9 134.3 Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+#9 134.4 Downloading cronsim-2.9-py3-none-any.whl (14 kB)
+#9 134.5 Downloading diskcache-5.6.3-py3-none-any.whl (45 kB)
+#9 134.6 Downloading docstring_parser-0.18.0-py3-none-any.whl (22 kB)
+#9 134.7 Downloading email_validator-2.4.0-py3-none-any.whl (36 kB)
+#9 134.8 Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+#9 134.9 Downloading google_auth-2.63.1-py3-none-any.whl (271 kB)
+#9 135.0 Downloading httpx_sse-0.4.3-py3-none-any.whl (9.0 kB)
+#9 135.1 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 135.2 Downloading joserfc-1.8.0-py3-none-any.whl (73 kB)
+#9 135.3 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#9 135.4 Downloading keyring-25.7.0-py3-none-any.whl (39 kB)
+#9 135.4 Downloading lupa-2.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.4 MB)
+#9 136.1    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 2.4/2.4 MB 3.4 MB/s eta 0:00:00
+#9 136.2 Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+#9 136.3 Downloading pathable-0.6.0-py3-none-any.whl (18 kB)
+#9 136.4 Downloading pathvalidate-3.3.1-py3-none-any.whl (24 kB)
+#9 136.5 Downloading prometheus_client-0.26.0-py3-none-any.whl (64 kB)
+#9 136.5 Downloading pydantic_settings-2.16.3-py3-none-any.whl (82 kB)
+#9 136.6 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#9 137.0    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 1.3/1.3 MB 3.4 MB/s eta 0:00:00
+#9 137.1 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#9 137.2 Downloading python_json_logger-4.2.0-py3-none-any.whl (14 kB)
+#9 137.2 Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+#9 137.3 Downloading redis-8.2.0-py3-none-any.whl (732 kB)
+#9 137.5    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 732.9/732.9 kB 3.8 MB/s eta 0:00:00
+#9 137.6 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#9 137.7 Downloading rich_rst-2.2.0-py3-none-any.whl (279 kB)
+#9 137.8 Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+#9 137.9 Downloading sse_starlette-3.0.3-py3-none-any.whl (11 kB)
+#9 138.0 Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+#9 138.1 Downloading uncalled_for-0.6.2-py3-none-any.whl (20 kB)
+#9 138.2 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#9 138.4 Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+#9 138.4 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#9 138.5 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#9 138.6 Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+#9 138.8 Downloading jeepney-0.9.0-py3-none-any.whl (49 kB)
+#9 138.9 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#9 139.0 Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#9 139.0 Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+#9 139.1 Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+#9 139.3 Downloading secretstorage-3.5.0-py3-none-any.whl (15 kB)
+#9 139.4 Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+#9 139.5 Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+#9 139.6 Downloading jaraco.classes-3.4.0-py3-none-any.whl (6.8 kB)
+#9 139.6 Downloading jaraco_context-6.1.2-py3-none-any.whl (7.9 kB)
+#9 139.7 Downloading jaraco_functools-4.6.0-py3-none-any.whl (11 kB)
+#9 139.8 Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+#9 139.9 Downloading more_itertools-11.2.1-py3-none-any.whl (74 kB)
+#9 140.9 Installing collected packages: sortedcontainers, pytz, pyperclip, zipp, websockets, urllib3, uncalled-for, tzdata, typing-extensions, threadpoolctl, sqlparse, smmap, six, shellingham, rpds-py, redis, pyyaml, python-multipart, python-json-logger, python-dotenv, pyparsing, pyjwt, pygments, pycparser, pyasn1, pyarrow, protobuf, prometheus-client, platformdirs, pillow, pathvalidate, pathable, packaging, numpy, more-itertools, mdurl, markupsafe, lxml, lupa, kiwisolver, jsonref, jeepney, jaraco.context, itsdangerous, idna, httpx-sse, h11, greenlet, graphql-core, fonttools, docstring-parser, dnspython, diskcache, cycler, cronsim, cloudpickle, click, charset_normalizer, certifi, cachetools, burner-redis, blinker, beartype, attrs, annotated-types, annotated-doc, werkzeug, uvicorn, typing-inspection, sqlalchemy, scipy, requests, referencing, python-docx, python-dateutil, pydantic-core, pyasn1-modules, py-key-value-shared, opentelemetry-proto, opentelemetry-api, markdown-it-py, Mako, joblib, jinja2, jaraco.functools, jaraco.classes, importlib_metadata, httpcore, gunicorn, graphql-relay, gitdb, fakeredis, exceptiongroup, email-validator, contourpy, cffi, anyio, watchfiles, starlette, sse-starlette, scikit-learn, rich, pydantic, py-key-value-aio, pandas, opentelemetry-semantic-conventions, matplotlib, jsonschema-specifications, jsonschema-path, httpx, graphene, gitpython, Flask, docker, cryptography, alembic, typer, SecretStorage, rich-rst, pydantic-settings, opentelemetry-sdk, openapi-pydantic, jsonschema, joserfc, google-auth, Flask-CORS, fastapi, pydocket, mcp, keyring, databricks-sdk, cyclopts, authlib, mlflow-tracing, mlflow-skinny, fastmcp, mlflow
+#9 176.1 Successfully installed Flask-3.1.3 Flask-CORS-6.0.5 Mako-1.4.3 SecretStorage-3.5.0 alembic-1.20.1 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 attrs-26.1.0 authlib-1.9.10 beartype-0.23.1 blinker-1.9.0 burner-redis-0.1.7 cachetools-6.2.6 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 contourpy-1.4.0 cronsim-2.9 cryptography-46.0.7 cycler-0.12.1 cyclopts-5.5.3 databricks-sdk-0.171.0 diskcache-5.6.3 dnspython-2.9.2 docker-7.2.0 docstring-parser-0.18.0 email-validator-2.4.0 exceptiongroup-1.3.2 fakeredis-2.34.1 fastapi-0.119.0 fastmcp-2.14.7 fonttools-4.69.1 gitdb-4.0.12 gitpython-3.2.1 google-auth-2.63.1 graphene-3.4.3 graphql-core-3.2.14 graphql-relay-3.2.0 greenlet-3.5.6 gunicorn-23.0.0 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 httpx-sse-0.4.3 idna-3.20 importlib_metadata-8.9.0 itsdangerous-2.2.0 jaraco.classes-3.4.0 jaraco.context-6.1.2 jaraco.functools-4.6.0 jeepney-0.9.0 jinja2-3.1.6 joblib-1.6.0 joserfc-1.8.0 jsonref-1.1.0 jsonschema-4.26.0 jsonschema-path-0.5.0 jsonschema-specifications-2025.9.1 keyring-25.7.0 kiwisolver-1.5.1 lupa-2.8 lxml-6.2.0 markdown-it-py-4.3.0 markupsafe-3.0.4 matplotlib-3.10.7 mcp-1.30.0 mdurl-0.1.2 mlflow-3.5.0 mlflow-skinny-3.5.0 mlflow-tracing-3.5.0 more-itertools-11.2.1 numpy-2.2.6 openapi-pydantic-0.6.0 opentelemetry-api-1.45.2 opentelemetry-proto-1.45.2 opentelemetry-sdk-1.45.2 opentelemetry-semantic-conventions-0.66b2 packaging-25.0 pandas-2.3.3 pathable-0.6.0 pathvalidate-3.3.1 pillow-13.0.0 platformdirs-4.14.9 prometheus-client-0.26.0 protobuf-6.33.6 py-key-value-aio-0.3.0 py-key-value-shared-0.3.0 pyarrow-21.0.0 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pydantic-settings-2.16.3 pydocket-0.33.0 pygments-2.21.0 pyjwt-2.15.1 pyparsing-3.3.3 pyperclip-1.11.0 python-dateutil-2.9.0.post0 python-docx-1.2.0 python-dotenv-1.2.4 python-json-logger-4.2.0 python-multipart-0.0.34 pytz-2026.6 pyyaml-6.0.4 redis-8.2.0 referencing-0.37.0 requests-2.34.2 rich-15.0.0 rich-rst-2.2.0 rpds-py-2026.9.1 scikit-learn-1.7.2 scipy-1.18.1 shellingham-1.5.4 six-1.17.0 smmap-5.0.3 sortedcontainers-2.4.0 sqlalchemy-2.0.44 sqlparse-0.6.1 sse-starlette-3.0.3 starlette-0.48.0 threadpoolctl-3.8.0 typer-0.29.3 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uncalled-for-0.6.2 urllib3-2.8.0 uvicorn-0.37.0 watchfiles-1.3.0 websockets-17.4 werkzeug-3.1.9 zipp-4.1.2
+#9 176.1 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 176.6 
+#9 176.6 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#9 176.6 [notice] To update, run: pip install --upgrade pip
+#9 DONE 177.5s
+System.Management.Automation.RemoteException
+#10 [5/7] COPY src/app.py /app/app.py
+#10 DONE 0.3s
+System.Management.Automation.RemoteException
+#11 [6/7] COPY exported_model /app/exported_model
+#11 DONE 0.2s
+System.Management.Automation.RemoteException
+#12 [7/7] RUN useradd --create-home appuser && chown -R appuser:appuser /app
+#12 DONE 0.5s
+System.Management.Automation.RemoteException
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 30.2s done
+#13 exporting manifest sha256:abbf41d62444a9da3116523cbcc36b364fc94e3cd095c341f574d2b2abfbcaba 0.0s done
+#13 exporting config sha256:b399bc82569f8d80b660e786a037860dc4c8497b21a530b3a209398e98b1e004 0.0s done
+#13 exporting attestation manifest sha256:ff98843d5a3d82c4318fb42bfe6b42ad0ac4dca6db44ba44ea85aba996af1070 0.0s done
+#13 exporting manifest list sha256:63586fe7b96a60537903749a5561c80adb60fdefdf80a5f9060099309841cbeb
+#13 exporting manifest list sha256:63586fe7b96a60537903749a5561c80adb60fdefdf80a5f9060099309841cbeb 0.0s done
+#13 naming to docker.io/library/adult-income-api:v1 done
+#13 unpacking to docker.io/library/adult-income-api:v1
+#13 unpacking to docker.io/library/adult-income-api:v1 12.9s done
+#13 DONE 43.3s

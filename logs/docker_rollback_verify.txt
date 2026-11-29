@@ -1,0 +1,35 @@
+PS> python src\promote.py --version 1
+{
+  "model": "adult-income-classifier",
+  "alias": "champion",
+  "version": "1",
+  "run_id": "eb9332d91af64e3f8477052d8f0a668c",
+  "model_uri": "models:/adult-income-classifier@champion"
+}
+PS> python src\export_model.py
+{
+  "name": "adult-income-classifier",
+  "version": "1",
+  "run_id": "eb9332d91af64e3f8477052d8f0a668c",
+  "source": "https://archive.ics.uci.edu/dataset/2/adult",
+  "dataset_sha256": "4b73a16de3b96fc1f83196b80c0bdd55bb5d6c3d00ed06e21b326477c84f73a9",
+  "features": [
+    "age",
+PS> docker stop adult-income-api; docker rm adult-income-api
+adult-income-api
+adult-income-api
+PS> docker run -d --name adult-income-api -p 127.0.0.1:8000:8000 adult-income-api:v1
+6bc6f976832c9cd837b6ebf4e23c4d468c838d700e84d1e17157ccb59635882b
+PS> curl.exe http://127.0.0.1:8000/metadata
+{"name":"adult-income-classifier","version":"1","run_id":"eb9332d91af64e3f8477052d8f0a668c","source":"https://archive.ics.uci.edu/dataset/2/adult","dataset_sha256":"4b73a16de3b96fc1f83196b80c0bdd55bb5d6c3d00ed06e21b326477c84f73a9","features":["age","workclass","fnlwgt","education","education-num","marital-status","occupation","relationship","race","sex","capital-gain","capital-loss","hours-per-week","native-country"],"numeric_features":["age","fnlwgt","education-num","capital-gain","capital-loss","hours-per-week"],"categorical_features":["workclass","education","marital-status","occupation","relationship","race","sex","native-country"],"classes":["<=50K",">50K"],"missing_marker":"?","n_test":16281}
+PS> python src\check_api.py
+PASS GET /health -> 200
+PASS GET /metadata -> 200
+PASS POST /predict:(batch of 3) -> 200
+PASS POST /predict: missing features -> 422
+PASS POST /predict: empty batch -> 422
+PASS POST /predict: extra field -> 422
+PASS POST /predict: wrong numeric type -> 422
+PASS POST /predict: single valid row -> 200
+PASS: все проверки API пройдены; ответы совпадают с экспортированной моделью
+CHECK_EXIT=0

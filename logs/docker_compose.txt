@@ -1,0 +1,103 @@
+PS> docker stop adult-income-api; docker rm adult-income-api
+adult-income-api
+adult-income-api
+PS> docker compose up -d --build
+ Image adult-income-api:v1 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 577B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 645B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 130B done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#5 DONE 0.1s
+
+#6 [internal] load build context
+#6 transferring context: 88.37MB 5.0s
+#6 transferring context: 146.83MB 8.0s done
+#6 DONE 8.1s
+
+#7 [2/7] WORKDIR /app
+#7 CACHED
+
+#8 [3/7] COPY requirements.txt .
+#8 CACHED
+
+#9 [4/7] RUN pip install --no-cache-dir -r requirements.txt
+#9 CACHED
+
+#10 [5/7] COPY src/app.py /app/app.py
+#10 CACHED
+
+#11 [6/7] COPY exported_model /app/exported_model
+#11 DONE 0.4s
+
+#12 [7/7] RUN useradd --create-home appuser && chown -R appuser:appuser /app
+#12 DONE 0.5s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 4.6s done
+#13 exporting manifest sha256:7b7e1be742f7e8d6fb741a1ddb0b5dea6dd01125f344119ca261f25cbf805565 0.0s done
+#13 exporting config sha256:9a6133b9c2ff9a9635111b41e38f18a5e51dc3ea058bac1e466bd95dd2a9b79b 0.0s done
+#13 exporting attestation manifest sha256:b7d9f87c6c972513e6685bfeeb6ed6d355d2399e8d6f26d6fbe8a8b2a658df0c 0.0s done
+#13 exporting manifest list sha256:33559c527b9723fc5c115834c47af15ce7c0c8d599bc4579f9e82a909a629b28 0.0s done
+#13 naming to docker.io/library/adult-income-api:v1
+#13 naming to docker.io/library/adult-income-api:v1 done
+#13 unpacking to docker.io/library/adult-income-api:v1
+#13 unpacking to docker.io/library/adult-income-api:v1 1.5s done
+#13 DONE 6.3s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image adult-income-api:v1 Built 
+ Network mlops_lab_default Creating 
+ Network mlops_lab_default Created 
+ Container mlops_lab-api-1 Creating 
+ Container mlops_lab-api-1 Created 
+ Container mlops_lab-api-1 Starting 
+ Container mlops_lab-api-1 Started 
+PS> docker compose ps
+NAME              IMAGE                 COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+mlops_lab-api-1   adult-income-api:v1   "uvicorn app:app --hтАж"   api       8 seconds ago   Up 7 seconds (healthy)   127.0.0.1:8000->8000/tcp
+PS> curl.exe http://127.0.0.1:8000/health
+{"status":"ok","model_version":"1","model":"adult-income-classifier"}
+PS> python src\check_api.py
+PASS GET /health -> 200
+PASS GET /metadata -> 200
+PASS POST /predict:(batch of 3) -> 200
+PASS POST /predict: missing features -> 422
+PASS POST /predict: empty batch -> 422
+PASS POST /predict: extra field -> 422
+PASS POST /predict: wrong numeric type -> 422
+PASS POST /predict: single valid row -> 200
+PASS: все проверки API пройдены; ответы совпадают с экспортированной моделью
+CHECK_EXIT=0
+PS> docker compose logs --tail 10
+api-1  | INFO:     172.18.0.1:43738 - "GET /health HTTP/1.1" 200 OK
+api-1  | INFO:     172.18.0.1:43754 - "GET /metadata HTTP/1.1" 200 OK
+api-1  | INFO:     prediction model_version=1 rows=3 latency_ms=15.362
+api-1  | INFO:     172.18.0.1:43756 - "POST /predict HTTP/1.1" 200 OK
+api-1  | INFO:     172.18.0.1:43758 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+api-1  | INFO:     172.18.0.1:43764 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+api-1  | INFO:     172.18.0.1:43774 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+api-1  | INFO:     172.18.0.1:43786 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+api-1  | INFO:     prediction model_version=1 rows=1 latency_ms=14.430
+api-1  | INFO:     172.18.0.1:43792 - "POST /predict HTTP/1.1" 200 OK
+PS> docker compose down
+ Container mlops_lab-api-1 Stopping 
+ Container mlops_lab-api-1 Stopped 
+ Container mlops_lab-api-1 Removing 
+ Container mlops_lab-api-1 Removed 
+ Network mlops_lab_default Removing 
+ Network mlops_lab_default Removed 

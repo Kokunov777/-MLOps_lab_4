@@ -1,0 +1,19 @@
+PS> docker logs adult-income-api --tail 20
+INFO:     127.0.0.1:59220 - "GET /health HTTP/1.1" 200 OK
+INFO:     model loaded from /app/exported_model, registry version=1
+INFO:     127.0.0.1:50918 - "GET /health HTTP/1.1" 200 OK
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+PS> python src\check_api.py
+PASS GET /health -> 200
+PASS GET /metadata -> 200
+PASS POST /predict:(batch of 3) -> 200
+PASS POST /predict: missing features -> 422
+PASS POST /predict: empty batch -> 422
+PASS POST /predict: extra field -> 422
+PASS POST /predict: wrong numeric type -> 422
+PASS POST /predict: single valid row -> 200
+PASS: все проверки API пройдены; ответы совпадают с экспортированной моделью
+CHECK_EXIT=0

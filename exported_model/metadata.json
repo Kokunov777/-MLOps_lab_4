@@ -1,0 +1,47 @@
+{
+  "name": "adult-income-classifier",
+  "version": "1",
+  "run_id": "eb9332d91af64e3f8477052d8f0a668c",
+  "source": "https://archive.ics.uci.edu/dataset/2/adult",
+  "dataset_sha256": "4b73a16de3b96fc1f83196b80c0bdd55bb5d6c3d00ed06e21b326477c84f73a9",
+  "features": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "education-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country"
+  ],
+  "numeric_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "categorical_features": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+  ],
+  "classes": [
+    "<=50K",
+    ">50K"
+  ],
+  "missing_marker": "?",
+  "n_test": 16281
+}

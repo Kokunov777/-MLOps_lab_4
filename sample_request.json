@@ -1,0 +1,52 @@
+{
+  "instances": [
+    {
+      "age": 25,
+      "workclass": "Private",
+      "fnlwgt": 226802,
+      "education": "11th",
+      "education-num": 7,
+      "marital-status": "Never-married",
+      "occupation": "Machine-op-inspct",
+      "relationship": "Own-child",
+      "race": "Black",
+      "sex": "Male",
+      "capital-gain": 0,
+      "capital-loss": 0,
+      "hours-per-week": 40,
+      "native-country": "United-States"
+    },
+    {
+      "age": 38,
+      "workclass": "Private",
+      "fnlwgt": 89814,
+      "education": "HS-grad",
+      "education-num": 9,
+      "marital-status": "Married-civ-spouse",
+      "occupation": "Farming-fishing",
+      "relationship": "Husband",
+      "race": "White",
+      "sex": "Male",
+      "capital-gain": 0,
+      "capital-loss": 0,
+      "hours-per-week": 50,
+      "native-country": "United-States"
+    },
+    {
+      "age": 28,
+      "workclass": "Local-gov",
+      "fnlwgt": 336951,
+      "education": "Assoc-acdm",
+      "education-num": 12,
+      "marital-status": "Married-civ-spouse",
+      "occupation": "Protective-serv",
+      "relationship": "Husband",
+      "race": "White",
+      "sex": "Male",
+      "capital-gain": 0,
+      "capital-loss": 0,
+      "hours-per-week": 40,
+      "native-country": "United-States"
+    }
+  ]
+}

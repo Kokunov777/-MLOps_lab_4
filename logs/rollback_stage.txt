@@ -1,0 +1,30 @@
+stopped uvicorn PID 18248
+stopped uvicorn PID 15656
+PS> python src\promote.py --version 1
+{
+  "model": "adult-income-classifier",
+  "alias": "champion",
+  "version": "1",
+  "run_id": "eb9332d91af64e3f8477052d8f0a668c",
+  "model_uri": "models:/adult-income-classifier@champion"
+}
+PS> python src\export_model.py
+{
+  "name": "adult-income-classifier",
+  "version": "1",
+  "run_id": "eb9332d91af64e3f8477052d8f0a668c",
+  "source": "https://archive.ics.uci.edu/dataset/2/adult",
+  "dataset_sha256": "4b73a16de3b96fc1f83196b80c0bdd55bb5d6c3d00ed06e21b326477c84f73a9",
+  "features": [
+    "age",
+started uvicorn PID 2156
+GET /metadata -> {"name":"adult-income-classifier","version":"1","run_id":"eb9332d91af64e3f8477052d8f0a668c
+PASS GET /health -> 200
+PASS GET /metadata -> 200
+PASS POST /predict:(batch of 3) -> 200
+PASS POST /predict: missing features -> 422
+PASS POST /predict: empty batch -> 422
+PASS POST /predict: extra field -> 422
+PASS POST /predict: wrong numeric type -> 422
+PASS POST /predict: single valid row -> 200
+PASS: все проверки API пройдены; ответы совпадают с экспортированной моделью

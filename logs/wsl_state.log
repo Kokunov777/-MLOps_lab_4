@@ -1,0 +1,6 @@
+Microsoft-Windows-Subsystem-Linux=Enabled
+VirtualMachinePlatform=Enabled
+Microsoft-Hyper-V-All=Enabled
+PendingFileRename=False
+CBSRebootPending=True
+WURebootRequired=False
