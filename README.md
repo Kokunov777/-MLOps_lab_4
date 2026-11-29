@@ -89,16 +89,7 @@ curl.exe http://127.0.0.1:8000/health
 docker compose down
 ```
 
-В Docker Compose нет `sudo`; `IMAGE_TAG` задаётся так:
-`$env:IMAGE_TAG = 'compose-demo'; docker compose up -d --build`.
 
-> Фактическое выполнение: Docker Desktop 4.100.1 установлен через
-> `winget install --id Docker.DockerDesktop --exact --scope machine`
-> (потребовалось подтверждение UAC), после включения WSL 2 и перезагрузки
-> движок Docker 29.9.3 заработал. Команды этого раздела выполнены реально:
-> собраны образы `adult-income-api:v1`/`:v2`, контейнер и Compose-сервис
-> проходили healthcheck, `check_api.py` дал 8 PASS из 8, обновление и откат
-> подтверждены через `/metadata`. Логи: `logs/docker_*.txt`.
 
 ## 6. Воспроизводимость
 
